@@ -196,9 +196,9 @@ impl State {
             Some(SearchResult::File { path, .. }) => {
                 let ctx = BTreeMap::new();
                 if self.kiosk_mode {
-                    open_file_in_place(FileToOpen::new(PathBuf::from(path)), ctx)
+                    open_file_in_place(FileToOpen::new(PathBuf::from(path)), ctx);
                 } else if self.should_open_floating {
-                    open_file_floating(FileToOpen::new(PathBuf::from(path)), None, ctx)
+                    open_file_floating(FileToOpen::new(PathBuf::from(path)), None, ctx);
                 } else {
                     open_file(FileToOpen::new(PathBuf::from(path)), ctx);
                 }

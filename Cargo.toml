@@ -5,7 +5,7 @@ authors = ["Aram Drevekenin <aram@poor.dev>"]
 edition = "2018"
 
 [dependencies]
-zellij-tile = "0.41.2"
+zellij-tile = "0.44.1"
 ignore = "0.4.23"
 fuzzy-matcher = "0.3.7"
 serde = { version = "1.0", features = ["derive"] }
